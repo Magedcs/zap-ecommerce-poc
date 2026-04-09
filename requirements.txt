@@ -1,0 +1,7 @@
+pandas
+openai
+scikit-learn
+numpy
+python-dotenv
+ipykernel
+networkx

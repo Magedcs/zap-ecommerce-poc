@@ -1,0 +1,12 @@
+# Environments
+venv/
+.venv/
+env/
+
+# API Keys
+.env
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
